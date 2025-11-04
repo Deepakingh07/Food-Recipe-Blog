@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- <link rel="stylesheet" href="../FontAwesome/css/all.min.css"  /> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <div class="topnav">
+            <div class="container flex">
+                <div class="navicons flex">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"> <i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"> <i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"> <i class="fa-brands fa-snapchat"></i></a>
+
+                </div>
+                <a href="#" class="srBtn">Submit Recipe <i class="fa-solid fa-plus"></i></a>
+            </div>
+        </div>
+
+        <div class="mainNav">
+            <div class="container flex">
+                <div class="logo flex">
+                    <img src="img/Logo.png" />
+                    <p>Recipe Blog</p>
+                </div>
+                <ul class="navlist flex">
+                    <li> <a href="#">Home</a></li>
+                    <li> <a href="#">About Us</a></li>
+                    <li> <a href="#">Recipes</a></li>
+                    <li> <a href="#">Help</a></li>
+                </ul>
+
+                <div class="searchBar flex">
+                    <input type="checkbox" name="check-toggle" id="checkbox" hidden="" />
+                    <label for="checkbox" class="toggle">
+                        <div class="toggle_circle"></div>
+                    </label>
+
+                    <i class="fa-solid fa-magnifying-glass" id="searchOpen"></i>
+                    <div class="navOnOff">
+                        <input type="checkbox" id="checkbox2" />
+                        <label for="checkbox2" class="toggle2">
+                            <div class="bar bar--top"></div>
+                            <div class="bar bar--middle"></div>
+                            <div class="bar bar--bottom"></div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="searchInput flex">
+                    <input type="text" placeholder="Search here..." />
+                    <i class="fa-solid fa-xmark flex" id="removeSearch"></i>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="bannerImg">
+            <div class="conainer">
+                <div class="bannerInfo flex">
+                    <h1 class="bannerTitle">Browny Cookies</h1>
+                    <p class="bannerPara">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Debitis, ipsam enim.
+                        Possimus tempore
+                        repellendus illum aperiam odio consequatur quasi alias dicta, pariatur laborum molestiae,
+                        voluptate fugit ad tenetur consequuntur ipsam.
+                    </p>
+                    <a href="#" class="bannerBtn">View Recipe <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="bannerSlider container">
+            <div class="sliderTitle flex">
+                <h4>My Lates Recipes</h4>
+                <div class="sliderF-Btn">
+                    <button id="sLeft">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <button id="sRight">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="bannerCards flex">
+                <!-- <div class="banner-Card flex">
+                    <img src="./img/1.jpg"/>
+                    <div class="bCardInfo">
+                        <span>Advanced </span>
+                        <h3>Browny Cookies</h3>
+                    </div>
+                </div>
+
+                <div class="banner-Card flex">
+                    <img src="./img/2.jpg"/>
+                    <div class="bCardInfo">
+                        <span>Advanced </span>
+                        <h3>Browny Cookies</h3>
+                    </div>
+                </div>
+
+                <div class="banner-Card flex">
+                    <img src="./img/3.jpg"/>
+                    <div class="bCardInfo">
+                        <span>Advanced </span>
+                        <h3>Browny Cookies</h3>
+                    </div>
+                </div> -->
+
+                <!-- <img src="./img/"/> -->
+            </div>
+        </section>
+
+        <section class="threeCards container flex">
+            <div class="tCard">
+                <div class="tCardImg">
+                    <img src="./img/1.jpg" />
+                    <span class="fa fa-star"></span>
+                </div>
+                <div class="tCarInfo flex">
+                    <label class="tLabel">Salad</label>
+                    <h2>Sunday Best Fruits Salad With Best Recipe</h2>
+                    <div class="start-rating flex">
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                    </div>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores
+                        quod architecto ipsa nam nulla ex explicabo?</p>
+                    <ul class="flex">
+                        <li><i class="fa-solid fa-user"></i>by</li>
+                        <li><i class="fa-regular fa-clock"></i>10 Mins</li>
+                        <li><i class="fa-regular fa-heart"></i>25 Like</li>
+                    </ul>
+                    <a href="#" class="tCartBtn">Read More</a>
+                </div>
+            </div>
+
+            <div class="tCard">
+                <div class="tCardImg">
+                    <img src="./img/2.jpg" />
+                    <span class="fa fa-star"></span>
+                </div>
+                <div class="tCarInfo flex">
+                    <label class="tLabel">Salad</label>
+                    <h2>Sunday Best Fruits Salad With Best Recipe</h2>
+                    <div class="start-rating">
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                    </div>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores
+                        quod architecto ipsa nam nulla ex explicabo?</p>
+                    <ul class="flex">
+                        <li><i class="fa-solid fa-user"></i>by</li>
+                        <li><i class="fa-regular fa-clock"></i>10 Mins</li>
+                        <li><i class="fa-regular fa-heart"></i>25 Like</li>
+                    </ul>
+                    <a href="#" class="tCartBtn">Read More</a>
+                </div>
+            </div>
+
+            <div class="tCard">
+                <div class="tCardImg">
+                    <img src="./img/3.jpg" />
+                    <span class="fa fa-star"></span>
+                </div>
+                <div class="tCarInfo flex">
+                    <label class="tLabel">Salad</label>
+                    <h2>Sunday Best Fruits Salad With Best Recipe</h2>
+                    <div class="start-rating">
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                    </div>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores
+                        quod architecto ipsa nam nulla ex explicabo?</p>
+                    <ul class="flex">
+                        <li><i class="fa-solid fa-user"></i>by</li>
+                        <li><i class="fa-regular fa-clock"></i>10 Mins</li>
+                        <li><i class="fa-regular fa-heart"></i>25 Like</li>
+                    </ul>
+                    <a href="#" class="tCartBtn">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="categoriesCards container flex ">
+            <a href="#" class="cateCard">
+                <div class="cateImg">
+                    <img src="./img/4.jpg" />
+                </div>
+                <div class="cateCardInfo flex">
+                    <span>1 Recipe</span>
+                    <h3>Choclate</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio, blanditiis!</p>
+
+                </div>
+            </a>
+
+            <a href="#" class="cateCard">
+                <div class="cateImg">
+                    <img src="./img/5.jpg" />
+                </div>
+                <div class="cateCardInfo flex">
+                    <span>1 Recipe</span>
+                    <h3>Choclate</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio, blanditiis!</p>
+
+                </div>
+            </a>
+
+            <a href="#" class="cateCard">
+                <div class="cateImg">
+                    <img src="./img/6.jpg" />
+                </div>
+                <div class="cateCardInfo flex">
+                    <span>1 Recipe</span>
+                    <h3>Choclate</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio, blanditiis!</p>
+
+                </div>
+            </a>
+
+            <a href="#" class="cateCard">
+                <div class="cateImg">
+                    <img src="./img/7.jpg" />
+                </div>
+                <div class="cateCardInfo flex">
+                    <span>1 Recipe</span>
+                    <h3>Choclate</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio, blanditiis!</p>
+
+                </div>
+            </a>
+
+            <a href="#" class="cateCard">
+                <div class="cateImg">
+                    <img src="./img/1.jpg" />
+                </div>
+                <div class="cateCardInfo flex">
+                    <span>1 Recipe</span>
+                    <h3>Choclate</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio, blanditiis!</p>
+
+                </div>
+            </a>
+
+            <a href="#" class="cateCard">
+                <div class="cateImg">
+                    <img src="./img/2.jpg" />
+                </div>
+                <div class="cateCardInfo flex">
+                    <span>1 Recipe</span>
+                    <h3>Choclate</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio, blanditiis!</p>
+
+                </div>
+            </a>
+
+            <a href="#" class="cateCard">
+                <div class="cateImg">
+                    <img src="./img/3.jpg" />
+                </div>
+                <div class="cateCardInfo flex">
+                    <span>1 Recipe</span>
+                    <h3>Choclate</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio, blanditiis!</p>
+
+                </div>
+            </a>
+
+            <a href="#" class="cateCard">
+                <div class="cateImg">
+                    <img src="./img/4.jpg" />
+                </div>
+                <div class="cateCardInfo flex">
+                    <span>1 Recipe</span>
+                    <h3>Choclate</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio, blanditiis!</p>
+
+                </div>
+            </a>
+        </section>
+
+        <section class="categorifilter container flex">
+            <div class="filter flex">
+                <div class="filtername">
+                    <div class="flex active">
+                        <i class="fa-solid fa-burger"></i>
+                        <h3>Quick Food</h3>
+                    </div>
+                </div>
+
+                <div class="filtername">
+                    <div class="flex ">
+                        <i class="fa-solid fa-burger"></i>
+                        <h3>Quick Food</h3>
+                    </div>
+                </div>
+
+                <div class="filtername">
+                    <div class="flex ">
+                        <i class="fa-solid fa-burger"></i>
+                        <h3>Quick Food</h3>
+                    </div>
+                </div>
+
+                <div class="filtername">
+                    <div class="flex ">
+                        <i class="fa-solid fa-burger"></i>
+                        <h3>Quick Food</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filterCards flex">
+                <div class="tCard">
+                    <div class="tCardImg">
+                        <img src="./img/1.jpg" />
+                        <span class="fa fa-star"></span>
+                    </div>
+                    <div class="tCarInfo flex">
+                        <label class="label">Pizza</label>
+                        <h2>Cheese Pizza</h2>
+                        <div class="start-rating flex">
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                        </div>
+
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores quod architecto ipsa nam nulla ex explicabo?</p>
+                        <ul class="flex">
+                            <li><i class="fa-solid fa-user"></i>by</li>
+                            <li><i class="fa-regular fa-clock"></i>10 Mins</li>
+                            <li><i class="fa-regular fa-heart"></i>25 Like</li>
+                        </ul>
+                        <a href="#" class="cateCarBtn">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="tCard">
+                    <div class="tCardImg">
+                        <img src="./img/6.jpg" />
+                        <span class="fa fa-star"></span>
+                    </div>
+                    <div class="tCarInfo flex">
+                        <label class="label">Pizza</label>
+                        <h2>Cheese Pizza</h2>
+                        <div class="start-rating flex">
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                        </div>
+
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores quod architecto ipsa nam nulla ex explicabo?</p>
+                        <ul class="flex">
+                            <li><i class="fa-solid fa-user"></i>by</li>
+                            <li><i class="fa-regular fa-clock"></i>10 Mins</li>
+                            <li><i class="fa-regular fa-heart"></i>25 Like</li>
+                        </ul>
+                        <a href="#" class="cateCarBtn">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="tCard">
+                    <div class="tCardImg">
+                        <img src="./img/3.jpg" />
+                        <span class="fa fa-star"></span>
+                    </div>
+                    <div class="tCarInfo flex">
+                        <label class="label">Pizza</label>
+                        <h2>Cheese Pizza</h2>
+                        <div class="start-rating flex">
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                        </div>
+
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores quod architecto ipsa nam nulla ex explicabo?</p>
+                        <ul class="flex">
+                            <li><i class="fa-solid fa-user"></i>by</li>
+                            <li><i class="fa-regular fa-clock"></i>10 Mins</li>
+                            <li><i class="fa-regular fa-heart"></i>25 Like</li>
+                        </ul>
+                        <a href="#" class="cateCarBtn ">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featuredRecipe container flex">
+            <div class="featureTitles flex">
+                <div class="titleIcon">
+                    <img src="./img/Logo.png"/>
+                </div>
+                <h1>Featured Recipes</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione, nam!</p>
+            </div>
+            <div class="featuredCards flex">
+                <div class="fCard">
+                    <div class="fCardImg">
+                        <img src="./img/6.jpg" />
+                        <div class="fauthorname flex">
+                            <img src="./img/user.jpg"/>
+                            <div class="fauth">
+                                <h5>Geeta Rawat</h5>
+                                <p>33 Recipes</p>
+                            </div>
+                        </div>
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="fCardInfo flex">
+                        <div class="start-rating flex">
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                        </div>
+                        <label>Beginner</label>
+                        <h2>Browny Cookies</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae dolorem exercitationem eius suscipit, ab dolor quam nisi cum rerum labore cupiditate unde asperiores rem, placeat sint iusto, numquam molestiae! Eveniet.</p>
+                        <a href="#" class="fCardBtn">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="fCard">
+                    <div class="fCardImg">
+                        <img src="./img/7.jpg" />
+                        <div class="fauthorname flex">
+                            <img src="./img/user.jpg"/>
+                            <div class="fauth">
+                                <h5>Geeta Rawat</h5>
+                                <p>33 Recipes</p>
+                            </div>
+                        </div>
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="fCardInfo flex">
+                        <div class="start-rating flex">
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                        </div>
+                        <label>Beginner</label>
+                        <h2>Browny Cookies</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae dolorem exercitationem eius suscipit, ab dolor quam nisi cum rerum labore cupiditate unde asperiores rem, placeat sint iusto, numquam molestiae! Eveniet.</p>
+                        <a href="#" class="fCardBtn">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="fCard">
+                    <div class="fCardImg">
+                        <img src="./img/2.jpg" />
+                        <div class="fauthorname flex">
+                            <img src="./img/user.jpg"/>
+                            <div class="fauth">
+                                <h5>Geeta Rawat</h5>
+                                <p>33 Recipes</p>
+                            </div>
+                        </div>
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="fCardInfo flex">
+                        <div class="start-rating flex">
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                        </div>
+                        <label>Beginner</label>
+                        <h2>Browny Cookies</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae dolorem exercitationem eius suscipit, ab dolor quam nisi cum rerum labore cupiditate unde asperiores rem, placeat sint iusto, numquam molestiae! Eveniet.</p>
+                        <a href="#" class="fCardBtn">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gfbg">
+            <div class="container flex">
+                <div class="greenWorld flex">
+                    <img src="./img/2.jpg"/>
+                    <div class="gfInfo">
+                        <span>Vegan</span>
+                        <h1>Green World</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <a href="#">click here <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="fruitWorld flex">
+                   <img src="./img/3.jpg"/>
+                   <div class="gfInfo">
+                    <span>Desserts</span>
+                    <h1>Fruity World</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <a href="#">click here <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="breakFastSec container flex">
+            <div class="leftSideSec">
+                <div class="leftBoxTitle">
+                    <h1>Enjoy Breakfast</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda beatae veniam ipsum quidem eveniet fugit aliquid, tempora autem quibusdam recusandae.</p>
+                </div>
+                <div class="leftPosts flex">
+                    <div class="tCard">
+                        <div class="tCardImg">
+                            <img src="./img/1.jpg" />
+                            <span class="fa fa-star"></span>
+                        </div>
+                        <div class="tCarInfo flex">
+                            <div class="start-rating flex">
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+                            <label class="tLabel">Salad</label>
+                            <h2>Sunday Best Fruits Salad With Best Recipe</h2>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores
+                                quod architecto ipsa nam nulla ex explicabo?</p>
+                            <a href="#" class="tCartBtn">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="tCard">
+                        <div class="tCardImg">
+                            <img src="./img/1.jpg" />
+                            <span class="fa fa-star"></span>
+                        </div>
+                        <div class="tCarInfo flex">
+                            <div class="start-rating flex">
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+                            <label class="tLabel">Salad</label>
+                            <h2>Sunday Best Fruits Salad With Best Recipe</h2>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores
+                                quod architecto ipsa nam nulla ex explicabo?</p>
+                            <a href="#" class="tCartBtn">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="tCard">
+                        <div class="tCardImg">
+                            <img src="./img/1.jpg" />
+                            <span class="fa fa-star"></span>
+                        </div>
+                        <div class="tCarInfo flex">
+                            <div class="start-rating flex">
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+                            <label class="tLabel">Salad</label>
+                            <h2>Sunday Best Fruits Salad With Best Recipe</h2>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores
+                                quod architecto ipsa nam nulla ex explicabo?</p>
+                            <a href="#" class="tCartBtn">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="tCard">
+                        <div class="tCardImg">
+                            <img src="./img/1.jpg" />
+                            <span class="fa fa-star"></span>
+                        </div>
+                        <div class="tCarInfo flex">
+                            <div class="start-rating flex">
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                            </div>
+                            <label class="tLabel">Salad</label>
+                            <h2>Sunday Best Fruits Salad With Best Recipe</h2>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus laboriosam quas magni, maiores
+                                quod architecto ipsa nam nulla ex explicabo?</p>
+                            <a href="#" class="tCartBtn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="yourAdvertise">
+                    <h1>Place Your Advertisments Here</h1>
+                </div>
+            </div>
+            <div class="rightSideSec">
+                <div class="aboutSec">
+                    <h3 class="tDesign">About Me</h3>
+                    <div class="aboutBox">
+                        <img src="./img/user.jpg"/>
+                        <h4>Geeta Rawat</h4>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque optio ea mollitia? Eaque minus sed, accusantium dolorem amet consectetur itaque magni, odit cum alias odio distinctio, magnam necessitatibus unde reprehenderit!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- <div class="new"></div> -->
+    <script src="js.js"></script>
+</body>
+
+</html>
