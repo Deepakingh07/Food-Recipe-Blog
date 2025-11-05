@@ -890,6 +890,9 @@ header {
     overflow:hidden;
     margin-top:40px;
     gap:22px;
+    display: flex ;
+     flex-wrap: wrap; /* so cards wrap properly instead of overflowing */
+  gap: 20px;  
 }
 
 .fCard{
@@ -900,6 +903,9 @@ header {
     border-radius:10px;
     box-shadow: 2px 11px 10px #777777 ;
     gap:20px;
+    max-width: 32%;
+    box-sizing: border-box;
+    flex:1 1 30%;
 }
 
 .fCardImg{
@@ -930,11 +936,19 @@ header {
     background:#fff;
     padding:15px;
     border-top-left-radius: 10px;
+    display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+
 }
 
 .fauthorname img{
-    width:40px;
-    margin-right:10px;
+    width: 40px;
+    height: 40px; /* fix height too */
+    object-fit: cover; /* prevent distortion */
+    border-radius: 50%; /* make it circular */
+    margin-right: 10px;
 }
 
 .fauth h5{
